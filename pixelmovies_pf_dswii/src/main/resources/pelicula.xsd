@@ -1,0 +1,105 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	targetNamespace="http://example.com/pelicula"
+	elementFormDefault="qualified">
+
+
+	<xs:element name="getPeliculaRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="idpelicula" type="xs:int" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="getPeliculaResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="nombrepelicula" type="xs:string" />
+				<xs:element name="directorpelicula" type="xs:string" />
+				<xs:element name="generopelicula" type="xs:string" />
+				<xs:element name="duracionpelicula" type="xs:string" />
+				<xs:element name="idiomaPelicula" type="xs:string" />
+				<xs:element name="clasificacionpelicula" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="registrarPeliculaRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="nombrepelicula" type="xs:string" />
+				<xs:element name="directorpelicula" type="xs:string" />
+				<xs:element name="generopelicula" type="xs:string" />
+				<xs:element name="duracionpelicula" type="xs:string" />
+				<xs:element name="idiomaPelicula" type="xs:string" />
+				<xs:element name="clasificacionpelicula" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="registrarPeliculaResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="mensaje" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="actualizarPeliculaRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="idpelicula" type="xs:int" />
+				<xs:element name="nombrepelicula" type="xs:string" />
+				<xs:element name="directorpelicula" type="xs:string" />
+				<xs:element name="generopelicula" type="xs:string" />
+				<xs:element name="duracionpelicula" type="xs:string" />
+				<xs:element name="idiomaPelicula" type="xs:string" />
+				<xs:element name="clasificacionpelicula" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="actualizarPeliculaResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="mensaje" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="eliminarPeliculaRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="idpelicula" type="xs:int" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="eliminarPeliculaResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="mensaje" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="getAllPeliculasRequest">
+		<xs:complexType />
+	</xs:element>
+	<xs:element name="getAllPeliculasResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="peliculas" minOccurs="0" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="idpelicula" type="xs:int" />
+							<xs:element name="nombrepelicula" type="xs:string" />
+							<xs:element name="directorpelicula" type="xs:string" />
+							<xs:element name="generopelicula" type="xs:string" />
+							<xs:element name="duracionpelicula" type="xs:string" />
+							<xs:element name="idiomaPelicula" type="xs:string" />
+							<xs:element name="clasificacionpelicula" type="xs:string" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

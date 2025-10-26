@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.com/reserva"
+           xmlns="http://example.com/reserva"
+           elementFormDefault="qualified">
+
+
+    <xs:element name="registrarReservaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="fechaReserva" type="xs:string"/>
+                <xs:element name="nombreCliente" type="xs:string"/>
+                <xs:element name="apellidoPatCliente" type="xs:string"/>
+                <xs:element name="apellidoMatCliente" type="xs:string"/>
+                <xs:element name="correoCliente" type="xs:string"/>
+                <xs:element name="fechaFuncion" type="xs:string"/>
+                <xs:element name="nombrePelicula" type="xs:string"/>
+                <xs:element name="generoPelicula" type="xs:string"/>
+                <xs:element name="clasifPelicula" type="xs:string"/>
+                <xs:element name="sala" type="xs:string"/>
+                <xs:element name="producto" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="registrarReservaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="mensaje" type="xs:string"/>
+                <xs:element name="fechaReserva" type="xs:string"/>
+                <xs:element name="fechaFuncion" type="xs:string"/>
+                <xs:element name="nombreCliente" type="xs:string"/>
+                <xs:element name="nombrePelicula" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+    <xs:element name="listarReservasRequest">
+        <xs:complexType>
+            <xs:sequence/>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="listarReservasResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="reservas" type="ReservaInfo" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="ReservaInfo">
+        <xs:sequence>
+            <xs:element name="idReserva" type="xs:int"/>
+            <xs:element name="fechaReserva" type="xs:string"/>
+            <xs:element name="nombreCliente" type="xs:string"/>
+            <xs:element name="apellidoPatCliente" type="xs:string"/>
+            <xs:element name="apellidoMatCliente" type="xs:string"/>
+            <xs:element name="correoCliente" type="xs:string"/>
+            <xs:element name="fechaFuncion" type="xs:string"/>
+            <xs:element name="nombrePelicula" type="xs:string"/>
+            <xs:element name="generoPelicula" type="xs:string"/>
+            <xs:element name="clasifPelicula" type="xs:string"/>
+            <xs:element name="sala" type="xs:string"/>
+            <xs:element name="producto" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:element name="actualizarReservaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="idReserva" type="xs:int"/>
+                <xs:element name="fechaReserva" type="xs:string"/>
+                <xs:element name="nombreCliente" type="xs:string"/>
+                <xs:element name="apellidoPatCliente" type="xs:string"/>
+                <xs:element name="apellidoMatCliente" type="xs:string"/>
+                <xs:element name="correoCliente" type="xs:string"/>
+                <xs:element name="fechaFuncion" type="xs:string"/>
+                <xs:element name="nombrePelicula" type="xs:string"/>
+                <xs:element name="generoPelicula" type="xs:string"/>
+                <xs:element name="clasifPelicula" type="xs:string"/>
+                <xs:element name="sala" type="xs:string"/>
+                <xs:element name="producto" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="actualizarReservaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="eliminarReservaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="idReserva" type="xs:int"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="eliminarReservaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

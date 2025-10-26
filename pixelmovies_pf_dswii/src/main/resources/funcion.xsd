@@ -1,0 +1,106 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    targetNamespace="http://example.com/funcion"
+    elementFormDefault="qualified">
+
+    <xs:element name="getFuncionRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="idfuncion" type="xs:int"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getFuncionResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="idsala" type="xs:int"/>
+                <xs:element name="codsala" type="xs:string"/>
+                <xs:element name="idpelicula" type="xs:int"/>
+                <xs:element name="nombrepelicula" type="xs:string"/>
+                <xs:element name="fechafuncion" type="xs:string"/>
+                <xs:element name="horainicio" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    <xs:element name="registrarFuncionRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="idsala" type="xs:int"/>
+                <xs:element name="codsala" type="xs:string"/>
+                <xs:element name="idpelicula" type="xs:int"/>
+                <xs:element name="nombrepelicula" type="xs:string"/>
+                <xs:element name="fechafuncion" type="xs:string"/>
+                <xs:element name="horainicio" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="registrarFuncionResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    <xs:element name="actualizarFuncionRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="idfuncion" type="xs:int"/>
+                <xs:element name="idsala" type="xs:int"/>
+                <xs:element name="codsala" type="xs:string"/>
+                <xs:element name="idpelicula" type="xs:int"/>
+                <xs:element name="nombrepelicula" type="xs:string"/>
+                <xs:element name="fechafuncion" type="xs:string"/>
+                <xs:element name="horainicio" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="actualizarFuncionResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="eliminarFuncionRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="idfuncion" type="xs:int"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="eliminarFuncionResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    <xs:element name="getAllFuncionesRequest">
+        <xs:complexType/>
+    </xs:element>
+
+    <xs:element name="getAllFuncionesResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="funciones" minOccurs="0" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="idfuncion" type="xs:int"/>
+                            <xs:element name="idsala" type="xs:int"/>
+                            <xs:element name="codsala" type="xs:string"/>
+                            <xs:element name="idpelicula" type="xs:int"/>
+                            <xs:element name="nombrepelicula" type="xs:string"/>
+                            <xs:element name="fechafuncion" type="xs:string"/>
+                            <xs:element name="horainicio" type="xs:string"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

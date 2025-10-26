@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bindings version="3.0" xmlns="https://jakarta.ee/xml/ns/jaxb">
+  <!--
+
+Este archivo ha sido generado por Eclipse Implementation of JAXB v3.0.0 
+Visite https://eclipse-ee4j.github.io/jaxb-ri 
+Todas las modificaciones realizadas en este archivo se perderán si se vuelve a compilar el esquema de origen. 
+Generado el: 2025.10.18 a las 10:39:32 AM PET 
+
+  -->
+  <bindings scd="x-schema::tns" xmlns:tns="http://example.com/funcion">
+    <schemaBindings map="false">
+      <package name="com.example.funcion"/>
+    </schemaBindings>
+    <bindings scd="tns:getAllFuncionesResponse">
+      <class ref="com.example.funcion.GetAllFuncionesResponse"/>
+    </bindings>
+    <bindings scd="tns:getFuncionRequest">
+      <class ref="com.example.funcion.GetFuncionRequest"/>
+    </bindings>
+    <bindings scd="tns:getFuncionResponse">
+      <class ref="com.example.funcion.GetFuncionResponse"/>
+    </bindings>
+    <bindings scd="tns:registrarFuncionRequest">
+      <class ref="com.example.funcion.RegistrarFuncionRequest"/>
+    </bindings>
+    <bindings scd="tns:registrarFuncionResponse">
+      <class ref="com.example.funcion.RegistrarFuncionResponse"/>
+    </bindings>
+    <bindings scd="tns:actualizarFuncionRequest">
+      <class ref="com.example.funcion.ActualizarFuncionRequest"/>
+    </bindings>
+    <bindings scd="tns:actualizarFuncionResponse">
+      <class ref="com.example.funcion.ActualizarFuncionResponse"/>
+    </bindings>
+    <bindings scd="tns:eliminarFuncionRequest">
+      <class ref="com.example.funcion.EliminarFuncionRequest"/>
+    </bindings>
+    <bindings scd="tns:eliminarFuncionResponse">
+      <class ref="com.example.funcion.EliminarFuncionResponse"/>
+    </bindings>
+    <bindings scd="tns:getAllFuncionesRequest">
+      <class ref="com.example.funcion.GetAllFuncionesRequest"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://example.com/pelicula">
+    <schemaBindings map="false">
+      <package name="com.example.pelicula"/>
+    </schemaBindings>
+    <bindings scd="tns:getAllPeliculasResponse">
+      <class ref="com.example.pelicula.GetAllPeliculasResponse"/>
+    </bindings>
+    <bindings scd="tns:getPeliculaRequest">
+      <class ref="com.example.pelicula.GetPeliculaRequest"/>
+    </bindings>
+    <bindings scd="tns:getPeliculaResponse">
+      <class ref="com.example.pelicula.GetPeliculaResponse"/>
+    </bindings>
+    <bindings scd="tns:registrarPeliculaRequest">
+      <class ref="com.example.pelicula.RegistrarPeliculaRequest"/>
+    </bindings>
+    <bindings scd="tns:registrarPeliculaResponse">
+      <class ref="com.example.pelicula.RegistrarPeliculaResponse"/>
+    </bindings>
+    <bindings scd="tns:actualizarPeliculaRequest">
+      <class ref="com.example.pelicula.ActualizarPeliculaRequest"/>
+    </bindings>
+    <bindings scd="tns:actualizarPeliculaResponse">
+      <class ref="com.example.pelicula.ActualizarPeliculaResponse"/>
+    </bindings>
+    <bindings scd="tns:eliminarPeliculaRequest">
+      <class ref="com.example.pelicula.EliminarPeliculaRequest"/>
+    </bindings>
+    <bindings scd="tns:eliminarPeliculaResponse">
+      <class ref="com.example.pelicula.EliminarPeliculaResponse"/>
+    </bindings>
+    <bindings scd="tns:getAllPeliculasRequest">
+      <class ref="com.example.pelicula.GetAllPeliculasRequest"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://example.com/producto">
+    <schemaBindings map="false">
+      <package name="com.example.producto"/>
+    </schemaBindings>
+    <bindings scd="tns:getAllProductosResponse">
+      <class ref="com.example.producto.GetAllProductosResponse"/>
+    </bindings>
+    <bindings scd="tns:getProductoRequest">
+      <class ref="com.example.producto.GetProductoRequest"/>
+    </bindings>
+    <bindings scd="tns:getProductoResponse">
+      <class ref="com.example.producto.GetProductoResponse"/>
+    </bindings>
+    <bindings scd="tns:registrarProductoRequest">
+      <class ref="com.example.producto.RegistrarProductoRequest"/>
+    </bindings>
+    <bindings scd="tns:registrarProductoResponse">
+      <class ref="com.example.producto.RegistrarProductoResponse"/>
+    </bindings>
+    <bindings scd="tns:actualizarProductoRequest">
+      <class ref="com.example.producto.ActualizarProductoRequest"/>
+    </bindings>
+    <bindings scd="tns:actualizarProductoResponse">
+      <class ref="com.example.producto.ActualizarProductoResponse"/>
+    </bindings>
+    <bindings scd="tns:eliminarProductoRequest">
+      <class ref="com.example.producto.EliminarProductoRequest"/>
+    </bindings>
+    <bindings scd="tns:eliminarProductoResponse">
+      <class ref="com.example.producto.EliminarProductoResponse"/>
+    </bindings>
+    <bindings scd="tns:getAllProductosRequest">
+      <class ref="com.example.producto.GetAllProductosRequest"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://example.com/sala">
+    <schemaBindings map="false">
+      <package name="com.example.sala"/>
+    </schemaBindings>
+    <bindings scd="tns:getAllSalasResponse">
+      <class ref="com.example.sala.GetAllSalasResponse"/>
+    </bindings>
+    <bindings scd="tns:getSalaRequest">
+      <class ref="com.example.sala.GetSalaRequest"/>
+    </bindings>
+    <bindings scd="tns:getSalaResponse">
+      <class ref="com.example.sala.GetSalaResponse"/>
+    </bindings>
+    <bindings scd="tns:registrarSalaRequest">
+      <class ref="com.example.sala.RegistrarSalaRequest"/>
+    </bindings>
+    <bindings scd="tns:registrarSalaResponse">
+      <class ref="com.example.sala.RegistrarSalaResponse"/>
+    </bindings>
+    <bindings scd="tns:actualizarSalaRequest">
+      <class ref="com.example.sala.ActualizarSalaRequest"/>
+    </bindings>
+    <bindings scd="tns:actualizarSalaResponse">
+      <class ref="com.example.sala.ActualizarSalaResponse"/>
+    </bindings>
+    <bindings scd="tns:eliminarSalaRequest">
+      <class ref="com.example.sala.EliminarSalaRequest"/>
+    </bindings>
+    <bindings scd="tns:eliminarSalaResponse">
+      <class ref="com.example.sala.EliminarSalaResponse"/>
+    </bindings>
+    <bindings scd="tns:getAllSalasRequest">
+      <class ref="com.example.sala.GetAllSalasRequest"/>
+    </bindings>
+  </bindings>
+  <bindings scd="x-schema::tns" xmlns:tns="http://example.com/reserva">
+    <schemaBindings map="false">
+      <package name="com.example.reserva"/>
+    </schemaBindings>
+    <bindings scd="tns:registrarReservaRequest">
+      <class ref="com.example.reserva.RegistrarReservaRequest"/>
+    </bindings>
+    <bindings scd="tns:registrarReservaResponse">
+      <class ref="com.example.reserva.RegistrarReservaResponse"/>
+    </bindings>
+    <bindings scd="tns:listarReservasRequest">
+      <class ref="com.example.reserva.ListarReservasRequest"/>
+    </bindings>
+    <bindings scd="tns:listarReservasResponse">
+      <class ref="com.example.reserva.ListarReservasResponse"/>
+    </bindings>
+    <bindings scd="~tns:ReservaInfo">
+      <class ref="com.example.reserva.ReservaInfo"/>
+    </bindings>
+    <bindings scd="tns:actualizarReservaRequest">
+      <class ref="com.example.reserva.ActualizarReservaRequest"/>
+    </bindings>
+    <bindings scd="tns:actualizarReservaResponse">
+      <class ref="com.example.reserva.ActualizarReservaResponse"/>
+    </bindings>
+    <bindings scd="tns:eliminarReservaRequest">
+      <class ref="com.example.reserva.EliminarReservaRequest"/>
+    </bindings>
+    <bindings scd="tns:eliminarReservaResponse">
+      <class ref="com.example.reserva.EliminarReservaResponse"/>
+    </bindings>
+  </bindings>
+</bindings>
+

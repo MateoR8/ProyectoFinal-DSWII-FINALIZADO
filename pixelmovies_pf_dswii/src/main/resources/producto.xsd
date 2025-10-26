@@ -1,0 +1,93 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	targetNamespace="http://example.com/producto"
+	elementFormDefault="qualified">
+
+
+	<xs:element name="getProductoRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="idProducto" type="xs:int" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="getProductoResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="nombreProducto" type="xs:string" />
+				<xs:element name="precioProducto" type="xs:double" />
+				<xs:element name="marcaProducto" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="registrarProductoRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="nombreProducto" type="xs:string" />
+				<xs:element name="precioProducto" type="xs:double" />
+				<xs:element name="marcaProducto" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="registrarProductoResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="mensaje" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="actualizarProductoRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="idProducto" type="xs:int" />
+				<xs:element name="nombreProducto" type="xs:string" />
+				<xs:element name="precioProducto" type="xs:double" />
+				<xs:element name="marcaProducto" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="actualizarProductoResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="mensaje" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="eliminarProductoRequest">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="idProducto" type="xs:int" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="eliminarProductoResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="mensaje" type="xs:string" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="getAllProductosRequest">
+		<xs:complexType />
+	</xs:element>
+	<xs:element name="getAllProductosResponse">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="productos" minOccurs="0" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="idProducto" type="xs:int" />
+							<xs:element name="nombreProducto" type="xs:string" />
+							<xs:element name="precioProducto" type="xs:double" />
+							<xs:element name="marcaProducto" type="xs:string" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
