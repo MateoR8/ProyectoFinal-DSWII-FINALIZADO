@@ -1,0 +1,40 @@
+use pixelmovies_db
+
+-- 5 Productos
+INSERT INTO productos (NOMBRE_PRODUCTO, PRECIO_PRODUCTO, MARCA_PRODUCTO) VALUES 
+('Popcorn tamaño grande', 27.00, 'Orville Redenbacher'),
+('Gaseosa vaso grande', 6.50, 'Inka Cola'),
+('Café', 5.00, 'Dell'),
+('Hot Dog', 14.50, 'Oscar Mayer'),
+('Nachos con queso', 10.00, 'Tostitos');
+
+-- 5 Películas
+INSERT INTO peliculas (NOMBREPELICULA, DIRECTORPELICULA, GENEROPELICULA, DURACIONPELICULA, IDIOMAPELICULA, CLASIFICACIONPELICULA) VALUES
+('Spider-Man: No Way Home', 'Jon Watts', 'Superhéroes', '02:28:00', 'Español', 'ATP'),
+('El Gran Escape', 'John Sturges', 'Aventura', '02:52:00', 'Español', 'ATP'),
+('El Padrino', 'Francis Ford Coppola', 'Drama', '02:55:00', 'Inglés', 'PG-13'),
+('La La Land', 'Damien Chazelle', 'Musical', '02:08:00', 'Español', 'ATP'),
+('Titanic', 'James Cameron', 'Drama', '03:15:00', 'Español', 'PG-13');
+
+
+INSERT INTO salas (CODSALA, CAPACIDAD) VALUES
+('SALA001', 50),
+('SALA002', 150),
+('SALA003', 75),
+('SALA004', 140),
+('SALA005', 120);
+
+INSERT INTO funciones (idfuncion, idsala, codsala, idpelicula, nombrepelicula, fechafuncion, horainicio) VALUES
+(1, 5, 'SALA005', 1, 'Spider-Man: No Way Home', '2025-06-02', '14:00:00'),
+(2, 4, 'SALA004', 2, 'El Gran Escape', '2025-07-08', '16:30:00'),
+(3, 2, 'SALA002', 3, 'El Padrino', '2025-05-05', '18:00:00'),
+(4, 3, 'SALA003', 4, 'La La Land', '2025-07-10', '20:15:00'),
+(5, 1, 'SALA001', 5, 'Titanic', '2025-08-15', '19:45:00');
+
+
+INSERT INTO tb_admin (contrasenia, nombre_usuario, nombre_usuario_real) VALUES
+('1234', 'admin', 'Administrador Principal'),
+('abcd', 'juan23', 'Juan Pérez'),
+('pass1', 'maria_l', 'María López'),
+('qwerty', 'carlos98', 'Carlos Ruiz'),
+('adminpass', 'luciaM', 'Lucía Martínez');

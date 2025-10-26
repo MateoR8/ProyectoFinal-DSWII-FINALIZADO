@@ -9,7 +9,7 @@ import { CommonModule } from '@angular/common';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'daw1-pixel-movies-front';
+  title = 'ProyectoFinal-DSWII';
 
   constructor(public router: Router) { }
 
@@ -18,7 +18,7 @@ export class AppComponent {
   }
 
   isRegisterRoute(): boolean{
-   return this.router.url === '/registrarAdmin' 
+   return this.router.url === '/registrarAdmin'
   }
 
   preguntaCerrarSesion(): void {

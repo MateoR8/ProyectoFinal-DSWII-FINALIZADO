@@ -1,5 +1,5 @@
 {
-  "name": "daw1-pixel-movies-front",
+  "name": "ProyectoFinal-DSWII",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:daw1-pixel-movies-front": "node dist/daw1-pixel-movies-front/server/server.mjs"
+    "serve:ssr:ProyectoFinal-DSWII": "node dist/ProyectoFinal-DSWII/server/server.mjs"
   },
   "private": true,
   "dependencies": {

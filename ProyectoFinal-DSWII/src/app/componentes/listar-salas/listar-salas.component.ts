@@ -1,18 +1,20 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
 import { Sala } from '../../models/sala';
 import { SalaService } from '../../services/sala.service';
 import { Router } from '@angular/router';
-import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-listar-salas',
+  standalone: true,
   imports: [CommonModule, FormsModule],
   templateUrl: './listar-salas.component.html',
-  styleUrl: './listar-salas.component.css'
+  styleUrls: ['./listar-salas.component.css']
 })
 export class ListarSalasComponent {
   salas: Sala[] = [];
+  salasOriginales: Sala[] = [];
   capacidadSeleccionada: number = 0;
 
   constructor(private salaService: SalaService, private router: Router) {}
@@ -25,6 +27,7 @@ export class ListarSalasComponent {
     this.salaService.getAllSalas().subscribe({
       next: (data) => {
         this.salas = data;
+        this.salasOriginales = data;
         console.log('Salas cargadas:', this.salas);
       },
       error: (err) => console.error('Error al obtener salas:', err)
@@ -39,7 +42,7 @@ export class ListarSalasComponent {
     this.router.navigate(['/actualizarSala', id]);
   }
 
-  eliminarSala(id: number) {
+  eliminarSala(id: number): void {
     if (confirm('¿Estás seguro de que deseas eliminar esta sala?')) {
       this.salaService.eliminarSala(id).subscribe({
         next: () => this.cargarSalas(),
@@ -48,13 +51,18 @@ export class ListarSalasComponent {
     }
   }
 
-  // En SOAP aún no implementamos el filtrado, así que lo dejamos vacío de momento
   filtrarSalas(): void {
-    alert('Filtrado aún no implementado en SOAP');
+    if (this.capacidadSeleccionada > 0) {
+      this.salas = this.salasOriginales.filter(
+        sala => sala.capacidad <= this.capacidadSeleccionada
+      );
+    } else {
+      this.salas = [...this.salasOriginales];
+    }
   }
 
   limpiarFiltros(): void {
     this.capacidadSeleccionada = 0;
-    this.cargarSalas();
+    this.salas = [...this.salasOriginales];
   }
 }

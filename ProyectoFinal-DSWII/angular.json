@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "daw1-pixel-movies-front": {
+    "ProyectoFinal-DSWII": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -13,7 +13,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/daw1-pixel-movies-front",
+            "outputPath": "dist/ProyectoFinal-DSWII",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -69,10 +69,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "daw1-pixel-movies-front:build:production"
+              "buildTarget": "ProyectoFinal-DSWII:build:production"
             },
             "development": {
-              "buildTarget": "daw1-pixel-movies-front:build:development"
+              "buildTarget": "ProyectoFinal-DSWII:build:development"
             }
           },
           "defaultConfiguration": "development"

@@ -1,93 +1,84 @@
-:host {
-    display: block;
-    height: 100%;
-    width: 100%;
-    justify-content: center;
-    align-items: center;
-  }
-
-  nav {
-    background-color: rgb(255, 81, 0);
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 20px;
+/* Contenedor principal /
+.container {
+  max-width: 1200px;
 }
 
-nav a {
-    padding-left: 30px;
-    padding-right: 10px;
-    text-decoration: none;
-    color: white;
-    text-align: center;
-}
-
-
-nav .form-control {
-    flex: 2;
-    max-width: 500px;
-    margin: 0 20px;
-    padding: 10px;
-    font-size: 16px;
-    border: none;
-    border-radius: 15px;
-}
-
-.imgLogo {
-    width: 20%;
-}
-
-/*-----------------------------------------------------------------------*/
-
-.nav-list {
-    background-color: rgb(255, 81, 0);
-    display: flex;
-    justify-content: center;
-}
-
-.nav-list > ul > li {
-    border-top: 2px solid rgba(120, 51, 51, 0.831);
-}
-
-.nav-list > ul > li > a{
-    color: white;
-}
-
-/*-----------------------------------------------------------------------*/
-
-.agregar-producto{
-    background-color: #2453ed;
-    text-decoration: none;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 18px;
-    margin-top: 20px;
-    margin-left: 18px;
-}
-
-.agregar-producto:hover {
-    background-color: #061059;
-}
-
-/*-----------------------------------------------------------------------*/
-
-.componenteImg {
-    height: 210px;
-    border: none;
-    box-shadow: none;
-    object-fit: cover;}
-
-.card {
-    align-items: center;
-    text-align: center;
-    border: none;
-}
-
+/ Título /
 .titulo {
-    font-size: 35pt;
+  font-size: 28pt;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
 }
 
+/ Imagen del producto /
+.componenteImg {
+  width: 120px;
+  margin: 20px auto;
+  display: block;
+}
+
+/ Tarjeta /
+.card {
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.card-body .d-flex .btn {
+  width: 120px;
+  margin: 5px;
+  font-size: 16px;
+}
+
+
+/ Botones principales /
+.btn-secondary {
+  background-color: #5a5a5a;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: #3d3d3d;
+}
+
+.btn-danger {
+  background-color: #e63946;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #c53030;
+}
+
+.btn-primary {
+  background-color: #2453ed;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #061059;
+}
+
+/ Botones dentro de la tarjeta /
+.btn-info {
+  background-color: #17a2b8;
+  border: none;
+}
+
+.btn-info:hover {
+  background-color: #117a8b;
+}
+
+/ Espaciado entre botones */
+.card-body .btn {
+  width: 100px;
+  margin: 5px;
+}
